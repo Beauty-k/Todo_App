@@ -1,0 +1,137 @@
+
+/*  @import "bootstrap";*/
+*{
+  margin: 0;
+  padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #c2c5aa;
+    margin: 0;
+    padding: 0;
+  }
+
+  .header{
+    height: 50px;
+    width: 100%;
+    background-color: #333d29;
+    color: #fff;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .heading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .item-list{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .lists{
+    height: 30px;
+    width: 350px;
+    margin-top: 40px;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    background-color: #a4ac86;
+    padding: 10px;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+  }
+  .item{
+    
+    margin-left: 20px;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+  }
+  .new-task{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 25px;
+    color:black;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    background-color: #a68a64;
+    padding: 10px;
+  }
+  .cont{
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  /* .btn-secondary{
+    height: 10px;
+    width: 30px;
+  } */
+  .f-b{
+    height: 30px;
+    width: 200px;
+    align-content: center;
+    text-align: center;
+    background-color: #c2c5aa;
+    border: 2px solid black;
+    border-radius: 5px;
+    /* color: black;*/
+   } 
+  
+   .inp{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 25px;
+
+   }
+   .c-b{
+    height: 35px;
+    width: 50px;
+    
+    
+   }
+   #c-b-t{
+    margin-top: 10px;
+    margin-right: 10px;
+   }
+   .input3{
+    display: flex;
+    justify-content: space-evenly;
+   }
+   .btn-secondary{
+    height: 40px;
+    /* width: 200px; */
+    margin-top: 25px;
+    text-decoration: none;
+    /* border: 2px soid grey; */
+    font-size: 25px;
+    /* color: burlywood; */
+    color: #582f0e;
+   }
+   .btn-primary{
+    margin-top: 25px;
+    margin-left: 40px;
+    height: 30px;
+    width: 100px;
+    background-color: #A19F45;
+   }
+   /* .cont2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+   } */
+   

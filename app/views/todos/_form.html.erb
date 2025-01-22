@@ -1,0 +1,23 @@
+<%= form_with(model: @todo, local: true) do |form| %>
+  <div class="input1 inp">
+    <%= form.label :title, "Task title" %>
+    <%= form.text_field :title, placeholder: "Enter task details", class: "f-b" %>
+
+  </div> 
+
+  <div class="input2 inp">
+    <%= form.label :description, "Task description" %>
+    <%= form.text_area :description,placeholder: "Enter task details", class: "f-b" %>
+  </div>
+
+  <div class="input3">
+    <%= form.label :completed, "Mark as completed",id: "c-b-t" %>
+    <%= form.check_box :completed, class: "c-b" %>
+  </div>
+
+    <div>
+        <%= form.submit class: "btn btn-primary" %>
+    </div>
+
+
+<% end %>
